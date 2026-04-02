@@ -1,0 +1,8 @@
+# Cached data (large parquet files)
+data/*
+!data/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
